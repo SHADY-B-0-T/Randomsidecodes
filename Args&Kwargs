@@ -1,0 +1,23 @@
+#Dealing with args and kwargs
+
+class Bio_Generator:
+    def __init__(self):
+        self.basic_details = self.get_basic_details()
+        self.generator(**self.basic_details)
+    def generator(self, **basic_details):
+        print("ID NUMBER : 2342 --- STUDENT NAME : {} --- CLASS : {} --- AGE : {} --- GENDER : {}".format(*list(basic_details.values())))
+    def get_basic_details(self):
+        self.name = input("Fullname?\n>")
+        self.grade = input("Class?\n")
+        self.age = input("Age?\n")
+        self.gender = input("Gender?\n")
+        return {"name": self.name,
+                "grade": self.grade,
+                "age": self.age,
+                "gender": self.gender,
+                }
+gen = Bio_Generator()
+
+
+
+
